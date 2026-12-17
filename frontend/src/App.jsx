@@ -1,4 +1,4 @@
-
+import UploadDocument from "./pages/UploadDocument";
 import { useState } from "react";
 import { Bell, Search, Menu } from "lucide-react";
 
@@ -43,9 +43,9 @@ function App() {
           </div>
         </header>
 
-        {activePage === "Dashboard" ? (
-          <Dashboard />
-        ) : (
+        {activePage === "Dashboard" && <Dashboard />}
+        {activePage === "Upload Documents" && <UploadDocument />}
+        {!["Dashboard", "Upload Documents"].includes(activePage) && (
           <div className="placeholder-page">
             <h2>{activePage}</h2>
             <p>

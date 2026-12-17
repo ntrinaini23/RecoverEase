@@ -1,0 +1,430 @@
+
+.upload-page {
+  max-width: 1500px;
+  padding: 31px 34px;
+  margin: auto;
+}
+
+.upload-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 27px;
+}
+
+.upload-header h1 {
+  font-size: 25px;
+  margin: 8px 0;
+  letter-spacing: -0.7px;
+}
+
+.upload-subtitle {
+  color: #91a0a9;
+  font-size: 12px;
+}
+
+.secure-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  background: #e8f6f1;
+  color: #148d7b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.upload-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.9fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.upload-main {
+  padding: 25px;
+}
+
+.upload-section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.upload-section-title h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.upload-section-title p {
+  color: #96a3aa;
+  font-size: 11px;
+  margin-top: 7px;
+}
+
+.drop-zone {
+  border: 2px dashed #cbded9;
+  border-radius: 12px;
+  background: #fbfdfd;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 25px;
+}
+
+.drop-zone:hover {
+  background: #f1faf7;
+  border-color: #159b88;
+}
+
+.upload-cloud-icon {
+  width: 66px;
+  height: 66px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: #e4f5f0;
+  color: #159b88;
+  margin-bottom: 16px;
+}
+
+.drop-zone h3 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.drop-zone p {
+  font-size: 11px;
+  color: #929fa8;
+  margin: 9px 0 19px;
+}
+
+.drop-zone p span {
+  color: #159b88;
+  font-weight: 700;
+}
+
+.file-format-tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.file-format-tags span {
+  padding: 6px 10px;
+  border-radius: 5px;
+  background: #edf4f3;
+  color: #66877f;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.drop-zone small {
+  color: #a0abb0;
+  font-size: 10px;
+}
+
+.selected-document {
+  border: 1px solid #e7eeee;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.document-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.document-icon {
+  width: 43px;
+  height: 43px;
+  background: #e8f5f1;
+  color: #159b88;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+}
+
+.document-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.document-name strong {
+  display: block;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.document-name span {
+  display: block;
+  font-size: 10px;
+  color: #99a6ad;
+  margin-top: 5px;
+}
+
+.remove-file {
+  border: none;
+  background: #fff0ed;
+  color: #ce705e;
+  padding: 8px;
+  border-radius: 7px;
+}
+
+.preview-heading {
+  display: flex;
+  justify-content: space-between;
+  margin: 22px 0 12px;
+  font-size: 11px;
+}
+
+.preview-heading span {
+  color: #9ba7ad;
+}
+
+.document-preview {
+  width: 100%;
+  height: 390px;
+  border: 1px solid #e7edef;
+  border-radius: 8px;
+}
+
+.image-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+  margin: auto;
+  border-radius: 8px;
+}
+
+.upload-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 21px;
+}
+
+.analyze-button {
+  background: #159b88;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 20px;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  transition: 0.2s;
+}
+
+.analyze-button:hover:not(:disabled) {
+  background: #107e70;
+}
+
+.analyze-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  border: 1px solid #e2e9e9;
+  background: white;
+  color: #71818b;
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.privacy-message {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #f0f8f6;
+  color: #159b88;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 20px;
+}
+
+.privacy-message p {
+  font-size: 10px;
+  line-height: 1.6;
+  margin: 0;
+  color: #66877f;
+}
+
+.upload-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.upload-help,
+.ai-info {
+  padding: 21px;
+}
+
+.upload-help h3,
+.ai-info h3 {
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.extract-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 21px;
+}
+
+.extract-number {
+  height: 29px;
+  min-width: 29px;
+  border-radius: 8px;
+  background: #e8f5f1;
+  color: #159b88;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.extract-item strong {
+  font-size: 11px;
+}
+
+.extract-item p {
+  font-size: 10px;
+  line-height: 1.5;
+  color: #97a3aa;
+  margin: 5px 0 0;
+}
+
+.ai-info {
+  background: #f5fbf9;
+}
+
+.ai-info-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: #e0f3ed;
+  color: #159b88;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.ai-info h3 {
+  margin-bottom: 9px;
+}
+
+.ai-info > p {
+  color: #83948e;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.ai-feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #498e7f;
+  font-size: 10px;
+  margin-top: 13px;
+}
+
+.upload-error {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #fff0ed;
+  color: #bd594b;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 15px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.extraction-result {
+  margin-top: 20px;
+}
+
+.extraction-result pre {
+  background: #f4f7f8;
+  border-radius: 9px;
+  padding: 16px;
+  font-size: 11px;
+  overflow-x: auto;
+}
+
+.result-warning {
+  color: #a66c29;
+  background: #fff8ec;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 850px) {
+  .upload-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .upload-page {
+    padding: 22px 15px;
+  }
+
+  .upload-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .upload-header h1 {
+    font-size: 21px;
+  }
+
+  .upload-main {
+    padding: 16px;
+  }
+
+  .drop-zone {
+    min-height: 260px;
+  }
+
+  .upload-actions {
+    flex-direction: column;
+  }
+
+  .analyze-button,
+  .secondary-button {
+    justify-content: center;
+  }
+}
